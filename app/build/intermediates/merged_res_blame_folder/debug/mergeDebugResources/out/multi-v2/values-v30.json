@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "cl.miturno.app-mergeDebugResources-64:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\juan\\.gradle\\caches\\8.9\\transforms\\74bd710abc9dba35697a577b9cdf0a62\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

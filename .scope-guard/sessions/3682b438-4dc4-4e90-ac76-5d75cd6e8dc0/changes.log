@@ -1,0 +1,4 @@
+app\build.gradle.kts
+app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml
+app\src\main\res\mipmap-anydpi-v26\ic_launcher_round.xml
+app\src\main\java\cl\miturno\app\MainActivity.kt
