@@ -6869,23 +6869,6 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\juan\\Videos\\gato\\app\\src\\main\\res\\values\\ic_launcher_background.xml",
-                    "from": {
-                        "startLines": "2",
-                        "startColumns": "4",
-                        "startOffsets": "55",
-                        "endColumns": "56",
-                        "endOffsets": "107"
-                    },
-                    "to": {
-                        "startLines": "620",
-                        "startColumns": "4",
-                        "startOffsets": "33332",
-                        "endColumns": "56",
-                        "endOffsets": "33384"
-                    }
-                },
-                {
                     "source": "C:\\Users\\juan\\.gradle\\caches\\8.9\\transforms\\664edc1de32b2e3d7641ca020397ad31\\transformed\\ui-graphics-release\\res\\values\\values.xml",
                     "from": {
                         "startLines": "2",
@@ -7031,6 +7014,23 @@
                         "endLines": "121,124,973,10750",
                         "endColumns": "55,47,51,24",
                         "endOffsets": "6200,6356,59172,710395"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\juan\\Videos\\gato\\app-turno\\app\\src\\main\\res\\values\\ic_launcher_background.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "56",
+                        "endOffsets": "107"
+                    },
+                    "to": {
+                        "startLines": "620",
+                        "startColumns": "4",
+                        "startOffsets": "33332",
+                        "endColumns": "56",
+                        "endOffsets": "33384"
                     }
                 },
                 {

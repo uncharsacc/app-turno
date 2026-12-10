@@ -1,16 +1,16 @@
 1<?xml version="1.0" encoding="utf-8"?>
 2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
 3    package="cl.miturno.app"
-4    android:versionCode="2"
-5    android:versionName="1.1" >
+4    android:versionCode="3"
+5    android:versionName="1.2" >
 6
 7    <uses-sdk
 8        android:minSdkVersion="26"
 9        android:targetSdkVersion="35" />
 10
 11    <uses-permission android:name="android.permission.INTERNET" />
-11-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:2:5-67
-11-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:2:22-64
+11-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:2:5-67
+11-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:2:22-64
 12
 13    <permission
 13-->[androidx.core:core:1.13.1] C:\Users\juan\.gradle\caches\8.9\transforms\62c1d73d0f828f7e28f6bad4399cd77c\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
@@ -24,36 +24,36 @@
 17-->[androidx.core:core:1.13.1] C:\Users\juan\.gradle\caches\8.9\transforms\62c1d73d0f828f7e28f6bad4399cd77c\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
 18
 19    <application
-19-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:3:5-13:19
+19-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:3:5-13:19
 20        android:allowBackup="false"
-20-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:4:34-61
+20-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:4:37-64
 21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 21-->[androidx.core:core:1.13.1] C:\Users\juan\.gradle\caches\8.9\transforms\62c1d73d0f828f7e28f6bad4399cd77c\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
 22        android:debuggable="true"
 23        android:extractNativeLibs="false"
 24        android:icon="@mipmap/ic_launcher"
-24-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:5:9-43
-25        android:label="Mi Turno"
-25-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:4:9-33
+24-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:5:9-43
+25        android:label="Mi Turno v3"
+25-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:4:9-36
 26        android:roundIcon="@mipmap/ic_launcher_round"
-26-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:6:9-54
+26-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:6:9-54
 27        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
-27-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:3:18-81
+27-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:3:18-81
 28        <activity
-28-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:7:9-12:20
+28-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:7:9-12:20
 29            android:name="cl.miturno.app.MainActivity"
-29-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:7:19-47
+29-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:7:19-47
 30            android:exported="true" >
-30-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:7:48-71
+30-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:7:48-71
 31            <intent-filter>
-31-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:8:13-11:29
+31-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:8:13-11:29
 32                <action android:name="android.intent.action.MAIN" />
-32-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:9:17-68
-32-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:9:25-66
+32-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:9:17-68
+32-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:9:25-66
 33
 34                <category android:name="android.intent.category.LAUNCHER" />
-34-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:10:17-76
-34-->C:\Users\juan\Videos\gato\app\src\main\AndroidManifest.xml:10:27-74
+34-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:10:17-76
+34-->C:\Users\juan\Videos\gato\app-turno\app\src\main\AndroidManifest.xml:10:27-74
 35            </intent-filter>
 36        </activity>
 37        <activity
